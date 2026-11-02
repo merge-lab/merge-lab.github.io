@@ -2,6 +2,10 @@
 title: News
 ---
 ## 2026
+* **Oct. 2026** -- Benito and [Siqi](https://siqishang.github.io) submitted “ORBIT: A Modular Multi-finger Robotic Hand Platform with Rotational Finger Reconfiguration” to IEEE RA-L! Check the arXiv [here](http://arxiv.org/abs/2610.33241)
+* **Oct. 2026** -- Aryaman and Caroline’s [pressure-sensing research](https://finearts.utexas.edu/news/dance-engineering-professors-team-build-ai-model-can-read-dance-movement) culminates in Sensorium II, using light to reveal the felt dimension of movement.
+* **Oct. 2026** -- [Bill](https://wfan19.github.io) was invited to give a young researcher talk at the Learning Based Robot Co-design workshop at IROS 2026!
+* **Sept. 2026** -- David B's paper on "[HEAP enables programmable stiffness in soft robots, reducing material use and producing customized bending, twisting, and articulated hand motions](https://doi.org/10.1002/adma.75168)" has been published in Advanced Materials 2026!
 * **Aug. 2026** -- MERGe Lab was selected to be one of the featured labs in the UT-wide "What Starts Here" film shoot
 * **Aug. 2026** -- [Bill](https://wfan19.github.io) has been accepted for two late-breaking results, one at IROS 2026 and one at ASSETS 2026. Congratulations!
 * **Jul. 2026** -- [Lilly](https://lillych.in) was selected to serve on the Awards Committee for BioRob 2026.

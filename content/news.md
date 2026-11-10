@@ -2,6 +2,7 @@
 title: News
 ---
 ## 2026
+* **Nov. 2026** -- Joseph submitted “OUCH: Objective, Uniform, Controlled Haptic Stimulation for Automated Neurological Assessment” to RoboSoft 2027 in collaboration with Stanford! Check the arXiv [here](https://arxiv.org/abs/2611.05741)
 * **Oct. 2026** -- Benito and [Siqi](https://siqishang.github.io) submitted “ORBIT: A Modular Multi-finger Robotic Hand Platform with Rotational Finger Reconfiguration” to IEEE RA-L! Check the arXiv [here](http://arxiv.org/abs/2610.33241)
 * **Oct. 2026** -- Aryaman and Caroline’s [dance research](https://finearts.utexas.edu/news/dance-engineering-professors-team-build-ai-model-can-read-dance-movement) showcased in the Sensorium II Dance Performance using lights and pressure sensing to visualize the felt dimension of movement.
 * **Oct. 2026** -- [Lilly](https://lillych.in) gave [a talk](https://www.lisglab.com/iros26workshop) at the 2026 IEEE IROS Workshop.

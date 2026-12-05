@@ -2,7 +2,7 @@
 title: People
 ---
 
-{{< img src="img/social/LabPeople2026.png" alt="A group of people stand in front of a wall of bowling pins. They are happily showing off the prizes they won at the carde" class="figure" >}}
+{{< img src="img/social/LabPeopleDec2026.jpg" alt="A group of people stand in front of a MERGE sign on the road" class="figure" >}}
 
 ## Prospective Lab Members
 If you would like to join MERGe Lab, please read [**this FAQ page**](https://lillych.in/faq/admissions/).
